@@ -1,0 +1,3 @@
+I need to know Linux commands to create files, folders, directories, and preform multiple tasks on the computer at once. 
+Practicing Linux commands is important to learn quicker ways to preform actions on a computer. We should also know these commands to help us in careers that require computer use. 
+The philosophy for Linux is to keep things stored, and have everything you need in a place where you can find when using commands. Linux can store store information used for programing. 
