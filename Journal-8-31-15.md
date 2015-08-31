@@ -1,3 +1,3 @@
 Hazing is forcing someone to do something in order to be apart of a group.Hazing is bad because it decreases peoples self esteem. Hazing can also harm someone physically and mentally.
 Hazing can indeed happen in computer science.It can happen to anyone including students of the computer science class.This can happen anytime, and it can happen for many reasons.
-I am not familiar with the Dunning-Kruger effect, so i do not know how it can negatively effect cs.
+The Dunning-Kruger effect is how much you know.Some people know more than others. Some people lie about how much they know.
